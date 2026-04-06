@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "prplos-dev",
+  "description": "prplOS firmware development toolkit for Claude Code",
+  "owner": {
+    "name": "Ivan Chapkailo"
+  },
+  "plugins": [
+    {
+      "name": "prplos-dev",
+      "description": "prplOS firmware development toolkit: ODL parameter scaffolding skill, PostToolUse ODL syntax validation, and Playwright browser MCP server for web-UI testing.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/septimomend/claude-plugin-prplos-dev.git",
+        "sha": "4f94e2d417928d251b0f381dd6524617654ce967"
+      },
+      "homepage": "https://github.com/septimomend/claude-plugin-prplos-dev"
+    }
+  ]
+}
