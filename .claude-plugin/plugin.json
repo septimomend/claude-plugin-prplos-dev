@@ -1,0 +1,8 @@
+{
+  "name": "prplos-dev",
+  "version": "1.0.0",
+  "description": "prplOS firmware development toolkit: ODL parameter scaffolding skill, PostToolUse ODL syntax validation, and Playwright browser MCP server for web-UI testing.",
+  "author": {
+    "name": "Ivan Chapkailo"
+  }
+}

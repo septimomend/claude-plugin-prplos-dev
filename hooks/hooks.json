@@ -1,0 +1,17 @@
+{
+  "description": "PostToolUse hook that validates .odl file syntax after every Write or Edit tool use",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash ${CLAUDE_PLUGIN_ROOT}/hooks/validate-odl.sh",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
